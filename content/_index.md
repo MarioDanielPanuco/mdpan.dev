@@ -13,7 +13,7 @@ Applied Mathematics and B.S. in Computer Science Engineering from UC Santa Cruz.
 
 I’m interested in mathematical and computational models of complex, high-dimensional systems, particularly physical and biological systems governed by multiscale dynamics.
 
-My work sits at the intersection of **scientific machine learning, numerical methods, and high-performance scientific computing**. I’m especially interested in neural operators and other learned representations of dynamical systems: how to build fast surrogate models for PDEs, evaluate them beyond short-term trajectory prediction, and use them for inverse problems, uncertainty-aware inference, and control.
+My work sits at the intersection of **scientific machine learning, numerical methods, and high-performance scientific computing**. I’m especially interested in neural operators and other learned representations of complex dynamics: how to build fast surrogate models for PDEs, evaluate them beyond short-term trajectory prediction, and use them for inverse problems, uncertainty-aware inference, and control.
 
 More broadly, I’m interested in computational methods that remain useful when systems are chaotic, partially observed, expensive to simulate, or difficult to model across multiple spatial and temporal scales.
 
@@ -29,7 +29,7 @@ More broadly, I’m interested in computational methods that remain useful when 
 
 - **Representation learning for physical systems:** latent and joint-embedding predictive models, including JEPA-style techniques, for learning compact representations of scientific and control dynamics.
 
-- **Complex dynamics:** chaotic PDEs, reduced-order modeling, coarse-graining, and evaluation methods that remain meaningful after pointwise trajectories diverge.
+- **Complex dynamics:** chaotic PDEs, low-rank representations, and uncertainty quantification that remain meaningful after pointwise trajectories diverge.
 
 - **Scientific software and HPC:** numerical algorithms, GPU computing, heterogeneous systems, performance engineering, and software infrastructure that accelerates scientific experimentation.
 
