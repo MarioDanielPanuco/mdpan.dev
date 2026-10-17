@@ -1,6 +1,6 @@
 +++
 title = "STARDATE"
-description = "An LCARS-style shipboard science console where every screen is a real physics simulation: stable fluids, 2-D Schrödinger, a free-boundary Grad-Shafranov tokamak equilibrium, Poincaré sections of a kicked twist map, and relativistic timekeeping. Rust, Dioxus, and wgpu/WGSL, running entirely in the browser."
+description = "A fictional shipboard science console where every screen is a real physics simulation: stable fluids, 2-D Schrödinger, a free-boundary Grad-Shafranov tokamak equilibrium, and Poincaré sections of a kicked twist map. Rust, Dioxus, and wgpu/WGSL, running entirely in the browser."
 weight = 1
 date = "2026-10-16"
 [taxonomies]
@@ -57,11 +57,11 @@ sources, and the visualization is the solver's output, not an animation of it.
 
 Release build, gzip sizes measured on the deployed assets:
 
-| Asset                            | Size                        |
-| -------------------------------- | --------------------------- |
-| WASM (engine, all solvers, UI)   | 3.10 MB raw, 1.15 MB gzipped |
-| JS glue                          | 26 KB gzipped               |
-| CSS                              | 1.9 KB gzipped              |
+| Asset                          | Size                         |
+| ------------------------------ | ---------------------------- |
+| WASM (engine, all solvers, UI) | 3.10 MB raw, 1.15 MB gzipped |
+| JS glue                        | 26 KB gzipped                |
+| CSS                            | 1.9 KB gzipped               |
 
 Source is private for now. Email me if you want to see the solver code or the
 readback-gate setup.
