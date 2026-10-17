@@ -1,7 +1,7 @@
 +++
 title = "alta.engineering"
 description = "Marketing site for my construction company: a Dioxus fullstack app pre-rendered to static HTML with WASM hydration, a WebGL wireframe-house hero, and a Cloudflare Worker behind the contact form."
-weight = 1
+weight = 2
 date = "2026-09-30"
 [taxonomies]
 tags = ["rust", "dioxus", "wasm", "cloudflare", "projects"]
